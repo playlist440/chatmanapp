@@ -1,0 +1,90 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Chatman"
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription" : {
+      "comment" : "Privacy - Camera Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Chatman opens the camera when you choose Camera from the plus button, or to scan the QR code that pairs this iPhone."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chatman opent de camera als je bij de plusknop voor Camera kiest, of om de QR-code te scannen waarmee je deze iPhone koppelt."
+          }
+        }
+      }
+    },
+    "NSContactsUsageDescription" : {
+      "comment" : "Privacy - Contacts Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Chatman uses your contacts to show the names and photos you already know, instead of whatever name someone set on Signal or WhatsApp. Your contacts stay on this device."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chatman gebruikt je contacten om de namen en foto's te tonen die je al kent, in plaats van de naam die iemand op Signal of WhatsApp heeft ingesteld. Je contacten blijven op dit apparaat."
+          }
+        }
+      }
+    },
+    "NSLocalNetworkUsageDescription" : {
+      "comment" : "Privacy - Local Network Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Chatman connects straight to your Nextcloud on your own network at home. Without this, Chatman doesn't work on Wi-Fi at home."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chatman verbindt thuis rechtstreeks met je Nextcloud op je eigen netwerk. Zonder deze toestemming werkt Chatman thuis op wifi niet."
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription" : {
+      "comment" : "Privacy - Location When In Use Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Chatman asks where you are only when you tap the location button, and sends it as a link in that one conversation. It is never collected, stored or shared anywhere else."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chatman vraagt je locatie alleen als je op de locatieknop tikt, en stuurt die als link in dat ene gesprek. Je locatie wordt nergens anders verzameld, bewaard of gedeeld."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.3"
+}
